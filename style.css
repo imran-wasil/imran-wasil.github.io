@@ -178,3 +178,25 @@ h3 { margin: 0 0 8px; font-size: 1.15rem; }
   border: 2px solid var(--accent);
   margin-left: 8px;
 }
+
+.project img.contain {
+  object-fit: contain;
+  background: #fff;
+  padding: 12px;
+}
+
+.status {
+  display: inline-block;
+  background: var(--accent);
+  color: #1f2328;
+  border-radius: 999px;
+  padding: 0 10px;
+  margin-left: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.repo-link { font-weight: 700; color: #7a4f0e; text-decoration: none; }
+
+.repo-link:hover { text-decoration: underline; }

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Imran Wasil Portfolio</title>
   <meta name="description" content="Portfolio of Imran Wasil, fourth-year Mechanical Engineering student at Toronto Metropolitan University.">
-  <meta name="claude:search" content="A one-page personal portfolio website for a mechanical engineering student, with an about section, skills, two Arduino project cards with photos, a work and education timeline and a contact button. Dark header with amber accents on a light page. Also called a resume site or GitHub Pages portfolio.">
+  <meta name="claude:search" content="A one-page personal portfolio website for a mechanical engineering student, with an about section, skills, three project cards with pictures, a work and education timeline and a contact button. Dark header with amber accents on a light page. Also called a resume site or GitHub Pages portfolio.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -60,6 +60,23 @@
 
     <section id="projects" class="section">
       <h2>Projects</h2>
+
+      <article class="project">
+        <img class="contain" src="images/pan-tilt-stand.jpg" alt="The 3D-printed parts of the pan-tilt phone stand drawn from their CAD files: base, base lid, turntable, spacer, coupler, arm, clamp spine and jaws" loading="lazy">
+        <div class="project-body">
+          <p class="meta">Nov 2026 &ndash; Present &middot; SolidWorks / 3D printing / Arduino <span class="status">In progress</span></p>
+          <h3>Pan-Tilt Phone Stand</h3>
+          <p>A desk stand that holds a phone and turns it left-right and up-down with two small stepper motors, steered by a joystick on a cable. Made for smooth video sweeps, overhead shots and time-lapses.</p>
+          <ul>
+            <li>Designed the printed parts in SolidWorks: base, lid, turntable, arms and an adjustable phone clamp</li>
+            <li>Bearings carry the load on both turning axes, so the motors only turn the parts</li>
+            <li>Designed around an Arduino Uno driving two 28BYJ-48 stepper motors from the joystick</li>
+            <li>Planned tests: repeatability, wobble, motor heat and battery life</li>
+          </ul>
+          <p class="tags"><span>SolidWorks</span><span>3D printing</span><span>Arduino</span><span>Stepper motors</span></p>
+          <p><a class="repo-link" href="https://github.com/imran-wasil/pan-tilt-phone-stand">CAD and print files on GitHub &rarr;</a></p>
+        </div>
+      </article>
 
       <article class="project">
         <img src="images/joystick-car.jpg" alt="Arduino car on a cardboard chassis with an ultrasonic sensor at the front and a joystick beside it" loading="lazy">
